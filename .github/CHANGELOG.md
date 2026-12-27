@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file.
 
+## <small>3.0.22 (2026-12-27)</small>
+
+* fix(deps): update dependency mysql2 to v3.25.0 [security] (#880) ([4f626b9](https://github.com/MKAbuMattar/express-boilerplate/commit/4f626b9)), closes [#880](https://github.com/MKAbuMattar/express-boilerplate/issues/880)
+* chore(deps): update dependency @biomejs/biome to v2.6.9 (#875) ([9e10118](https://github.com/MKAbuMattar/express-boilerplate/commit/9e10118)), closes [#875](https://github.com/MKAbuMattar/express-boilerplate/issues/875)
+* chore(deps): update typescript (#876) ([63f6c00](https://github.com/MKAbuMattar/express-boilerplate/commit/63f6c00)), closes [#876](https://github.com/MKAbuMattar/express-boilerplate/issues/876)
+* chore(deps): update typescript (#878) ([ab8644c](https://github.com/MKAbuMattar/express-boilerplate/commit/ab8644c)), closes [#878](https://github.com/MKAbuMattar/express-boilerplate/issues/878)
+* chore(deps): update vitest to v5.1.2 (#877) ([3cb1add](https://github.com/MKAbuMattar/express-boilerplate/commit/3cb1add)), closes [#877](https://github.com/MKAbuMattar/express-boilerplate/issues/877)
+
 ## <small>3.0.21 (2026-11-28)</small>
 
 * fix(deps): update dependency bullmq to v6.7.10 (#874) ([cb3ee39](https://github.com/MKAbuMattar/express-boilerplate/commit/cb3ee39)), closes [#874](https://github.com/MKAbuMattar/express-boilerplate/issues/874)
