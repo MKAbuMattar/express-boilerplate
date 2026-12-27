@@ -23,7 +23,7 @@
     "@express-boilerplate/common": "workspace:*",
     "inversify": "8.3.0",
     "mongodb": "7.9.1",
-    "mysql2": "3.24.6",
+    "mysql2": "3.25.0",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
     "sql.js": "1.17.0",
