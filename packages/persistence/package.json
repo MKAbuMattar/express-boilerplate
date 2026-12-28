@@ -22,7 +22,7 @@
   "dependencies": {
     "@express-boilerplate/common": "workspace:*",
     "inversify": "8.3.1",
-    "mongodb": "7.10.1",
+    "mongodb": "8.0.0",
     "mysql2": "3.27.0",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
