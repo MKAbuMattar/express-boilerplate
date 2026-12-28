@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## <small>3.0.23 (2026-12-28)</small>
+
+* fix(deps): update all non-major dependencies (#879) ([7eef054](https://github.com/MKAbuMattar/express-boilerplate/commit/7eef054)), closes [#879](https://github.com/MKAbuMattar/express-boilerplate/issues/879)
+* chore(deps): update typescript (#882) ([4798f87](https://github.com/MKAbuMattar/express-boilerplate/commit/4798f87)), closes [#882](https://github.com/MKAbuMattar/express-boilerplate/issues/882)
+
 ## <small>3.0.22 (2026-12-27)</small>
 
 * fix(deps): update dependency mysql2 to v3.25.0 [security] (#880) ([4f626b9](https://github.com/MKAbuMattar/express-boilerplate/commit/4f626b9)), closes [#880](https://github.com/MKAbuMattar/express-boilerplate/issues/880)
