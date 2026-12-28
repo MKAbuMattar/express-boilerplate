@@ -17,13 +17,13 @@
   "dependencies": {
     "@express-boilerplate/common": "workspace:*",
     "@express-boilerplate/persistence": "workspace:*",
-    "inversify": "8.3.0",
-    "nodemailer": "10.6.1"
+    "inversify": "8.3.1",
+    "nodemailer": "10.6.11"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
     "@types/nodemailer": "8.0.2",
-    "rimraf": "6.1.4",
+    "rimraf": "6.1.6",
     "typescript": "7.1.2"
   },
   "engines": {
