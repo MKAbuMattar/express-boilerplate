@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## <small>3.0.25 (2026-12-30)</small>
+
+* fix(deps): update all non-major dependencies (#889) ([c76fb48](https://github.com/MKAbuMattar/express-boilerplate/commit/c76fb48)), closes [#889](https://github.com/MKAbuMattar/express-boilerplate/issues/889)
+
 ## <small>3.0.24 (2026-12-29)</small>
 
 * fix(deps): update dependency bullmq to v6.9.2 (#888) ([b2df451](https://github.com/MKAbuMattar/express-boilerplate/commit/b2df451)), closes [#888](https://github.com/MKAbuMattar/express-boilerplate/issues/888)
