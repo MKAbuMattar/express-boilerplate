@@ -21,7 +21,7 @@
     "@opentelemetry/instrumentation-http": "0.303.0",
     "@opentelemetry/resources": "3.2.0",
     "@opentelemetry/sdk-node": "0.303.0",
-    "bullmq": "6.9.2",
+    "bullmq": "6.9.3",
     "envalid": "9.0.0",
     "inversify": "8.3.1",
     "ioredis": "6.2.0",
