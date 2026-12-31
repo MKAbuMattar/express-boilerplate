@@ -182,7 +182,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  archiver-utils>glob: 15.0.14
+  archiver-utils>glob: 15.0.17
   '@inkjs/ui>deepmerge': '-'
 
 patchedDependencies:
