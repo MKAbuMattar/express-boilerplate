@@ -23,7 +23,7 @@
   "devDependencies": {
     "@types/node": "26.6.12",
     "@types/nodemailer": "8.0.2",
-    "rimraf": "6.1.6",
+    "rimraf": "6.1.7",
     "typescript": "7.1.2"
   },
   "engines": {
