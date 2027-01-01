@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## <small>3.0.26 (2027-01-01)</small>
+
+* fix(deps): update all non-major dependencies (#892) ([30ce6cf](https://github.com/MKAbuMattar/express-boilerplate/commit/30ce6cf)), closes [#892](https://github.com/MKAbuMattar/express-boilerplate/issues/892)
+* chore(deps): update dependency archiver-utils>glob to v15 [security] (#890) ([401e881](https://github.com/MKAbuMattar/express-boilerplate/commit/401e881)), closes [#890](https://github.com/MKAbuMattar/express-boilerplate/issues/890)
+* chore(deps): update dependency archiver-utils>glob to v15.0.17 (#891) ([8a76244](https://github.com/MKAbuMattar/express-boilerplate/commit/8a76244)), closes [#891](https://github.com/MKAbuMattar/express-boilerplate/issues/891)
+
 ## <small>3.0.25 (2026-12-30)</small>
 
 * fix(deps): update all non-major dependencies (#889) ([c76fb48](https://github.com/MKAbuMattar/express-boilerplate/commit/c76fb48)), closes [#889](https://github.com/MKAbuMattar/express-boilerplate/issues/889)
