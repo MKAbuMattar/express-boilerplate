@@ -33,7 +33,7 @@
     "@types/node": "26.6.12",
     "rimraf": "6.1.7",
     "typescript": "7.1.2",
-    "tsx": "4.23.16"
+    "tsx": "4.23.18"
   },
   "engines": {
     "node": ">=26"
