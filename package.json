@@ -46,7 +46,7 @@
     "test:cov": "turbo run test:cov"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.12",
     "turbo": "2.11.18"
   },
   "engines": {
