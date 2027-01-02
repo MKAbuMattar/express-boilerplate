@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## <small>3.0.27 (2027-01-02)</small>
+
+* fix(deps): update all non-major dependencies (#893) ([a528637](https://github.com/MKAbuMattar/express-boilerplate/commit/a528637)), closes [#893](https://github.com/MKAbuMattar/express-boilerplate/issues/893)
+
 ## <small>3.0.26 (2027-01-01)</small>
 
 * fix(deps): update all non-major dependencies (#892) ([30ce6cf](https://github.com/MKAbuMattar/express-boilerplate/commit/30ce6cf)), closes [#892](https://github.com/MKAbuMattar/express-boilerplate/issues/892)
